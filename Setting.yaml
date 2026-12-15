@@ -126,7 +126,7 @@
   idolCardPrimaStellaDearnessLevel: 37
   researchPointLimit: 99999999
   profileReport2026Enable: true
-  memoryInheritSelectAfterCardEnable: false
+  memoryInheritSelectAfterCardEnable: true
   iosAppStorageLimitMax: 15
   iosAppStorageLimitMin: 8
   androidAppStorageLimitMax: 15
@@ -208,6 +208,7 @@
   produceSupportCardEventProduceCardUpgradeConditionSetID: cd-produce_support_card_event_produce_card_upgrade_condition_set_id-is_open
   produceLatestHistoryProducerLevelRange: 5
   produceEventModeProduceConditionSetID: cd_produce-event-mode-produce
+  produceHatsuboshiIdolFestivalEasyModeConditionSetID: cd-hif-easy_mode-open-26-1215
   gashaPickupStoryCampaignCharacterDearnessLevel: 3
   gashaAnimationReversalSsrPermil: 100
   gashaAnimationReversalPickUpProduceIdolSsrPermil: 50
@@ -261,6 +262,7 @@
   producerRankingBGMAssetID: sud_bgm_general_producerranking-001
   producerRankingCharacterAnimationLowerLimitRank: 2000
   producerRankingTowerLayerHighScoreViewConditionSetID: cd-unlock-producer-ranking_tower-score
+  producerRankingEndTimeDisplayHour: 48
   competitionMaxDeckCount: 20
   competitionDeckNameLengthLimit: 14
   competitionMaxDailyPlayCount: 1
@@ -305,9 +307,10 @@
   refineMaxSubMemoryCount: 9
   refineRankingDisplayCount: 100
   refineRankingRankLimit: 10000
-  refineMemoryRecommendProduceCardCoefficientPermil: 6000
-  refineMemoryRecommendProduceItemCoefficientPermil: 8000
-  refineMemoryRecommendDeckBuffCoefficientPermil: 1300
+  refineMemoryRecommendProduceCardCoefficientPermil: 1000
+  refineMemoryRecommendProduceItemCoefficientPermil: 1500
+  refineMemoryRecommendDeckBuffCoefficientPermil: 1100
+  trailEventPortalAggregationEnable: true
   webStoreLinkURL: https://gakuen.idolmaster-official.jp/
   webStoreShopBannerIOSDisplayEnable: false
   webStoreShopBannerIOSAssetID: img_web-store_home-jewel-shop-banner

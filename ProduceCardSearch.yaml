@@ -646,6 +646,112 @@
   plan4GroupTypes: []
   isFusionTopOnly: false
   produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-active_skill-random-deck_grave-2
+  cardRarities: []
+  produceCardIds: []
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories:
+  - ProduceCardCategory_ActiveSkill
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckGrave
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: ランダムな山札か捨札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCardCategory
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_ActiveSkill
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: アクティブスキルカード
+    targetId: Label_ActiveSkillCard
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
 - id: p_card_search-active_skill-target
   cardRarities: []
   produceCardIds: []
@@ -3316,6 +3422,384 @@
   plan4GroupTypes: []
   isFusionTopOnly: false
   produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-1_096
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_096
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 表現力α
+    targetId: p_card-01-ref-1_096
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-1_097
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_097
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 判断力α
+    targetId: p_card-01-ref-1_097
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-1_098
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_098
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 応用力α
+    targetId: p_card-01-ref-1_098
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-2_121
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_121
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 完成度α
+    targetId: p_card-01-ref-2_121
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-2_122
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_122
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 習熟度α
+    targetId: p_card-01-ref-2_122
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-p_card-01-ref-2_123
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_123
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 洗練度α
+    targetId: p_card-01-ref-2_123
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
 - id: p_card_search-deck_all-p_card-02-ido-3_211
   cardRarities: []
   produceCardIds:
@@ -3884,6 +4368,59 @@
     produceStepType: ProduceStepType_Unknown
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: 名前に「基本」を含むスキルカード
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_all-support-unique
+  cardRarities: []
+  produceCardIds: []
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: support-unique
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: サポートカード固有スキルカード
     targetId: ""
     targetLevel: 0
     effectValue1: 0
@@ -4626,6 +5163,86 @@
   plan4GroupTypes: []
   isFusionTopOnly: false
   produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck_grave-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_DeckGrave
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 山札か捨札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
 - id: p_card_search-deck-1
   cardRarities: []
   produceCardIds: []
@@ -4655,6 +5272,86 @@
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: 山札のスキルカード1枚
     targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-deck-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Deck
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 山札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
@@ -4761,6 +5458,86 @@
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: 山札の先頭から5枚のスキルカード
     targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-grave-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Grave
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 捨札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
@@ -5133,6 +5910,86 @@
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: 自然体の魅力
     targetId: p_card-01-ido-3_213
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-hand-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Hand
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 手札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
@@ -5898,6 +6755,86 @@
   plan4GroupTypes: []
   isFusionTopOnly: false
   produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-lost-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Lost
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 除外にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
 - id: p_card_search-lost-p_card-02-ido-3_104
   cardRarities: []
   produceCardIds:
@@ -6114,6 +7051,86 @@
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: でこれーとまじっく
     targetId: p_card-03-ido-3_144
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-mental_skill-deck
+  cardRarities: []
+  produceCardIds: []
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories:
+  - ProduceCardCategory_MentalSkill
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Deck
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 山札にある
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCardCategory
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_MentalSkill
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: メンタルスキルカード
+    targetId: Label_MentalSkillCard
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
@@ -9577,6 +10594,486 @@
     produceStepType: ProduceStepType_Unknown
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: スキルカード（R以上）
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-1_096
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_096
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 表現力α
+    targetId: p_card-01-ref-1_096
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-1_097
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_097
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 判断力α
+    targetId: p_card-01-ref-1_097
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-1_098
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_098
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 応用力α
+    targetId: p_card-01-ref-1_098
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-2_121
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_121
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 完成度α
+    targetId: p_card-01-ref-2_121
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-2_122
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_122
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 習熟度α
+    targetId: p_card-01-ref-2_122
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
+    targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-random-deck_all-2-p_card-01-ref-2_123
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-2_123
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Random
+  cardPositionType: ProduceCardPositionType_DeckAll
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 2
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 洗練度α
+    targetId: p_card-01-ref-2_123
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_PlainText
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 2枚
     targetId: ""
     targetLevel: 0
     effectValue1: 0
@@ -14383,6 +15880,60 @@
   plan4GroupTypes: []
   isFusionTopOnly: false
   produceCardPickFusionType: ProduceCardPickFusionType_Unknown
+- id: p_card_search-target-p_card-01-ref-1_099
+  cardRarities: []
+  produceCardIds:
+  - p_card-01-ref-1_099
+  upgradeCounts: []
+  planType: ProducePlanType_Unknown
+  cardCategories: []
+  cardStatusType: ProduceCardSearchStatusType_Unknown
+  orderType: ProduceCardOrderType_Unknown
+  cardPositionType: ProduceCardPositionType_Target
+  cardSearchTag: ""
+  produceCardRandomPoolId: ""
+  limitCount: 0
+  staminaMinMaxType: ConditionMinMaxType_Unknown
+  staminaMin: 0
+  staminaMax: 0
+  examEffectType: ProduceExamEffectType_Unknown
+  effectGroupIds: []
+  isSelf: false
+  produceDescriptions:
+  - produceDescriptionType: ProduceDescriptionType_ProduceCard
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: 適応力α
+    targetId: p_card-01-ref-1_099
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  produceCardPoolId: ""
+  costType: ExamCostType_Unknown
+  isCustomized: false
+  fusionCountMin: 0
+  fusionCountMax: 0
+  plan4GroupTypes: []
+  isFusionTopOnly: false
+  produceCardPickFusionType: ProduceCardPickFusionType_Unknown
 - id: p_card_search-target-p_card-02-act-1_003-for_hif_memory
   cardRarities: []
   produceCardIds:
@@ -18917,8 +20468,34 @@
     produceCardMovePositionType: ProduceCardMovePositionType_Unknown
     produceStepType: ProduceStepType_Unknown
     produceStepBusinessType: ProduceStepBusinessType_Unknown
-    text: トラブルカード
+    text: 手札にある
     targetId: ""
+    targetLevel: 0
+    effectValue1: 0
+    effectValue2: 0
+    effectCount: 0
+    turn: 0
+    costValue: 0
+    produceDescriptionSwapId: ""
+    originProduceExamTriggerId: ""
+    originProduceExamEffectId: ""
+    originProduceCardStatusEnchantId: ""
+    originProduceCardMoveEffectTriggerType: ProduceCardMoveEffectTriggerType_Unknown
+    originMoveProduceExamTriggerId: ""
+    originMoveProduceExamEffectId: ""
+    isCost: false
+    isOnlyOutGame: false
+    changeColor: false
+  - produceDescriptionType: ProduceDescriptionType_ProduceCardCategory
+    examDescriptionType: ExamDescriptionType_Unknown
+    examEffectType: ProduceExamEffectType_Unknown
+    produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
+    produceCardCategory: ProduceCardCategory_Trouble
+    produceCardMovePositionType: ProduceCardMovePositionType_Unknown
+    produceStepType: ProduceStepType_Unknown
+    produceStepBusinessType: ProduceStepBusinessType_Unknown
+    text: トラブルカード
+    targetId: Label_TroubleSkillCard
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
@@ -19043,16 +20620,16 @@
   effectGroupIds: []
   isSelf: false
   produceDescriptions:
-  - produceDescriptionType: ProduceDescriptionType_PlainText
+  - produceDescriptionType: ProduceDescriptionType_ProduceCardCategory
     examDescriptionType: ExamDescriptionType_Unknown
     examEffectType: ProduceExamEffectType_Unknown
     produceCardGrowEffectType: ProduceCardGrowEffectType_Unknown
-    produceCardCategory: ProduceCardCategory_Unknown
+    produceCardCategory: ProduceCardCategory_Trouble
     produceCardMovePositionType: ProduceCardMovePositionType_Unknown
     produceStepType: ProduceStepType_Unknown
     produceStepBusinessType: ProduceStepBusinessType_Unknown
     text: トラブルカード
-    targetId: ""
+    targetId: Label_TroubleSkillCard
     targetLevel: 0
     effectValue1: 0
     effectValue2: 0
