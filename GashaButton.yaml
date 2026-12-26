@@ -214,6 +214,60 @@
   displayAfterLimitReached: false
   resourceTextType: GashaButtonResourceTextType_Unknown
   isOverride: false
+- id: gasha_button_01120-select-pickup-001
+  name: 有償10回ガシャ
+  description: 有償10回ガシャ
+  type: GashaButtonType_Static
+  rewardCount: 9
+  fixRewardCount: 1
+  resourceType: ResourceType_JewelPaidOnly
+  resourceId: ""
+  limitType: GashaLimitType_Total
+  limitCount: 1
+  resourceQuantity: 2500
+  maxDrawCount: 0
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_FixSsr
+  appealText: ""
+  highAppealType: GashaButtonAppealType_FixSsr
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_DrawableCount
+  bottomAppealText: あと{0}回
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
+- id: gasha_button_01120-ssr-50-001
+  name: 1回引く
+  description: 有償1回ガシャ
+  type: GashaButtonType_Static
+  rewardCount: 1
+  fixRewardCount: 0
+  resourceType: ResourceType_JewelPaidOnly
+  resourceId: ""
+  limitType: GashaLimitType_Total
+  limitCount: 1
+  resourceQuantity: 500
+  maxDrawCount: 0
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_AppealText
+  appealText: 1回限り
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
 - id: gasha_button_animate-ssr-00630
   name: 有償10回ガシャ
   description: 有償10回ガシャ
@@ -1942,6 +1996,33 @@
   displayAfterLimitReached: false
   resourceTextType: GashaButtonResourceTextType_Unknown
   isOverride: false
+- id: gasha_button-01120-wednesday-001-ticket-01
+  name: チケットで引く
+  description: チケットで引く
+  type: GashaButtonType_Dynamic
+  rewardCount: 1
+  fixRewardCount: 0
+  resourceType: ResourceType_Item
+  resourceId: item-gashaticket-new-wednesday-26-1230-1
+  limitType: GashaLimitType_Unknown
+  limitCount: 0
+  resourceQuantity: 1
+  maxDrawCount: 1
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: cd_gasha_have_ticket_item-gashaticket-new-wednesday-26-1230-1
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_Unknown
+  appealText: ""
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
 - id: gasha_button-640-fes
   name: 5回ガシャ
   description: 5回ガシャ
@@ -2022,6 +2103,33 @@
   bottomAppealText: ""
   displayAfterLimitReached: false
   resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
+- id: gasha_button-continuous-003
+  name: アイテムで引く
+  description: 引き放題ガシャ
+  type: GashaButtonType_Static
+  rewardCount: 0
+  fixRewardCount: 1
+  resourceType: ResourceType_Item
+  resourceId: item_gacha-coin-continuous-003
+  limitType: GashaLimitType_Total
+  limitCount: 3
+  resourceQuantity: 1
+  maxDrawCount: 0
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 2
+  appealType: GashaButtonAppealType_Unknown
+  appealText: ""
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Item
   isOverride: false
 - id: gasha_button-free-1-01
   name: 無料1回ガシャ
@@ -3211,6 +3319,33 @@
   displayAfterLimitReached: false
   resourceTextType: GashaButtonResourceTextType_Unknown
   isOverride: false
+- id: gasha_ticket_ssr_button-13
+  name: 新春記念SSR確定ガシャチケットで引く
+  description: SSR確定1連
+  type: GashaButtonType_Dynamic
+  rewardCount: 1
+  fixRewardCount: 0
+  resourceType: ResourceType_Item
+  resourceId: item-gashaticket-ssr-fix_13
+  limitType: GashaLimitType_Unknown
+  limitCount: 0
+  resourceQuantity: 1
+  maxDrawCount: 1
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_FixSsr
+  appealText: ""
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
 - id: gasha_ticket_ssr_button-5
   name: 1.5th アニバーサリー記念SSR確定ガシャチケットで引く
   description: SSR確定1連
@@ -3346,6 +3481,33 @@
   displayAfterLimitReached: false
   resourceTextType: GashaButtonResourceTextType_Unknown
   isOverride: false
+- id: gasha-ticket-ssr-idol-livetour_button-01
+  name: ライブツアー限定 SSR Pアイドル確定ガシャチケットで引く
+  description: ライブツアー限定SSRアイドル確定1連
+  type: GashaButtonType_Dynamic
+  rewardCount: 1
+  fixRewardCount: 0
+  resourceType: ResourceType_Item
+  resourceId: item-gashaticket-ssr-idol-livetour-fix_1
+  limitType: GashaLimitType_Unknown
+  limitCount: 0
+  resourceQuantity: 1
+  maxDrawCount: 1
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_FixSsr
+  appealText: ""
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
 - id: gasha-ticket-ssr-idol-seasons_button-01
   name: シーズン限定 SSR Pアイドル確定ガシャチケットで引く
   description: シーズン限定SSRアイドル確定1連
@@ -3354,6 +3516,33 @@
   fixRewardCount: 0
   resourceType: ResourceType_Item
   resourceId: item-gashaticket-ssr-idol-season-fix_4
+  limitType: GashaLimitType_Unknown
+  limitCount: 0
+  resourceQuantity: 1
+  maxDrawCount: 1
+  discountLimitType: GashaLimitType_Unknown
+  discountLimitCount: 0
+  discountResourceQuantity: 0
+  viewConditionSetId: ""
+  unlockConditionSetId: ""
+  order: 1
+  appealType: GashaButtonAppealType_FixSsr
+  appealText: ""
+  highAppealType: GashaButtonAppealType_Unknown
+  highAppealText: ""
+  bottomAppealType: GashaButtonAppealType_Unknown
+  bottomAppealText: ""
+  displayAfterLimitReached: false
+  resourceTextType: GashaButtonResourceTextType_Unknown
+  isOverride: false
+- id: gasha-ticket-ssr-support-livetour_button-01
+  name: ライブツアー限定 SSR サポートカード確定ガシャチケットで引く
+  description: ライブツアー限定SSRサポートカード確定1連
+  type: GashaButtonType_Dynamic
+  rewardCount: 1
+  fixRewardCount: 0
+  resourceType: ResourceType_Item
+  resourceId: item-gashaticket-ssr-support-livetour-fix_1
   limitType: GashaLimitType_Unknown
   limitCount: 0
   resourceQuantity: 1
